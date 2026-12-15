@@ -149,10 +149,7 @@ pub fn is_valid_name(name: &str) -> bool {
         return false;
     }
     let stem = trimmed.split('.').next().unwrap_or(trimmed);
-    if RESERVED.iter().any(|r| stem.eq_ignore_ascii_case(r)) {
-        return false;
-    }
-    true
+    !RESERVED.iter().any(|r| stem.eq_ignore_ascii_case(r))
 }
 
 /// A directory of profiles.
