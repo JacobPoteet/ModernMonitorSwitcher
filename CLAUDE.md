@@ -4,8 +4,8 @@ Saves monitor arrangements as named profiles and switches between them from the 
 or `msw.exe`. Windows 10 and 11, Rust with a Tauri settings window, installed per-user and
 self-updating. `README.md` covers use, install and how profile matching works.
 
-Follows the workflow standard in the user CLAUDE.md: squash merges, `/ship` to land a PR,
-`/release` to cut one, bugs fixed when found. Deviations are listed at the end.
+Follows the workflow standard in the user CLAUDE.md: squash merges, `/release` to cut a release,
+ bugs fixed when found. Deviations are listed at the end.
 
 ## Commands
 
